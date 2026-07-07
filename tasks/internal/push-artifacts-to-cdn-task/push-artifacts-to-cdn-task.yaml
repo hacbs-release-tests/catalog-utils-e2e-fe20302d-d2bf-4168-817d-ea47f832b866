@@ -179,7 +179,7 @@ spec:
 
   steps:
     - name: push-artifacts-to-cdn
-      image: quay.io/konflux-ci/release-service-utils@sha256:67bb57a671d7e1b8d51ee07cefcca4ac46db02b8c3a9ee8fad60fb9365aab324
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:df9ed2a14575d22555fc538fdb43a3076caebaeafbe1303f90b170a6dcd7ec3c
       securityContext:
         runAsUser: 1001
       computeResources:
